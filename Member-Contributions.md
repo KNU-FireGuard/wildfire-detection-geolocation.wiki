@@ -1,3 +1,5 @@
+# Team Contributions
+
 ## [Backend]유선우
 
 * 프로젝트 구조·환경 구성
